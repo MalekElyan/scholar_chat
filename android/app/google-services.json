@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "901678465774",
+    "project_id": "chat-app-bedf4",
+    "storage_bucket": "chat-app-bedf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901678465774:android:1796481753620a79a569ff",
+        "android_client_info": {
+          "package_name": "com.example.scholar_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_DH3rmR-2N2CfxfrDQelTpDzuiV0OASg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
